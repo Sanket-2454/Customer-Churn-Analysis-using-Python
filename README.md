@@ -21,7 +21,7 @@ KPI Calculation
 Exploratory Data Analysis (EDA)
 Data Visualization
 Business Insights
-Recommendations
+
 📈 Key KPIs
 Total Customers
 Churn Rate
